@@ -1,92 +1,79 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script src="https://kit.fontawesome.com/68520139aa.js" crossorigin="anonymous"></script>
-</head>
-<body>
-<header>
-<img class="img_pic" src="images\jazanu.jpeg" alt="jazan University image"
-width="200" height="95" style="float:right">
-<h2>Faculty Portfolio</h2>
-</h2>
-</header>
-<section>
-<nav>
-<ul>
-<li><a href="home.html">
-<i class="fa-solid fa-house"></i>
-Home</a></li>
-</ul>
-</nav>
-<article>
-<img src="images\facultypic.jpg" alt="faculty image" width="600" height="250">
-<h1>Dr.Mohammed Mukkaram Ali</h1>
-<h2>Lecturer of Computer Science</h2>
-<h3>Applied College</h3>
-</article>
-</section>
-<footer>
-<p>Footer</p>
-</footer>
-</body>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assignment 4</title>
 <style>
 * {
 box-sizing: border-box;
 }
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+.wrapper {
+width: 960px;
+padding: 0;
+margin: 0 auto;
+}
 header {
-background-color: lightblue;
-text-align: center;
-padding: 2px;
-font-size: 25px;
-color: white;
-}
-nav {
-float: left;
-width: 20%;
-height: 300px;
-background: #fff;
-padding: 20px;
-}
-nav ul {
-list-style-type: none;
+width: 100%;
+height: 70px;
 padding: 0;
 margin: 0;
-width: 300px;
+background-color: #FC3;
+border: 2px solid #777;
 }
-nav li a {
-display: block;
-color: #000;
-padding: 8px 16px;
-text-decoration: none;
-}
-.icon {
-margin-right: 10px;
-}
-/* Change the link color on hover */
-nav li a:hover {
-background-color: #fad390;
-color: #fff;
-}
-article {
-float: left;
-padding: 20px;
-width: 80%;
-background-color: #f1f1f1;
+main {
+width: 100%;
 height: 400px;
+padding: 0;
+margin: 0;
+border: 2px solid #E6A0A0;
+}
+nav {
+width: 100px;
+height: 390px;
+float: left;
+padding: 5px;
+margin: 0;
+border: 2px solid #9B59B6;
+}
+.content {
+width: 800px;
+height: 390px;
+float: right;
+padding: 5px;
+margin: 0;
+border: 2px solid #20B2AA;
 }
 footer {
-background-color: lightblue;
-padding: 10px;
-text-align: center;
-color: green;
-}
-section::after {
-content: "";
-display: table;
-clear: both;
-}
-img {
-
-border: 5px solid #555;
+width: 100%;
+height: 50px;
+padding: 5px;
+margin: 0;
+border: 2px solid #B5C98A;
 }
 </style>
-</html
+</head>
+<body>
+<div class="wrapper">
+<header>
+Header
+</header>
+<main>
+<nav>
+Navigation
+</nav>
+<div class="content">
+Content
+</div>
+</main>
+
+<footer>
+Footer
+</footer>
+</div>
+</body>
+</html>
